@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eng-neweraprotect.vercel.app/sitemap.xml
